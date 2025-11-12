@@ -12,9 +12,9 @@ app.secret_key = "abc123"  # Change this for production
 app.config['MAIL_SERVER']='smtp.gmail.com'
 app.config['MAIL_PORT']=587
 app.config['MAIL_USE_TLS']=True
-app.config['MAIL_USERNAME']='chikineshailesh@gmail.com'
-app.config['MAIL_PASSWORD']='rdie bptb nodm jkyf'
-app.config['MAIL_DEFAULT_SENDER']=('Notes app','chikineshailesh@gmail.com')
+app.config['MAIL_USERNAME']='mamidibhanuprakash123@gmail.com'
+app.config['MAIL_PASSWORD']='jnii trel suhs wmpe'
+app.config['MAIL_DEFAULT_SENDER']=('Notes app','mamidibhanuprakash123@gmail.com')
 mail=Mail(app)
 
 
@@ -310,7 +310,7 @@ def contact():
         # ✅ Create email message
         msg = Message(
             subject=f"New Contact Message from {name}",
-            recipients=['chikineshailesh@gmail.com'],  # <-- your email
+            recipients=['mamidibhanuprakash2003@gmail.com'],  # <-- your email
             body=f"""
 You have received a new message via your Notes Management System contact form.
 
