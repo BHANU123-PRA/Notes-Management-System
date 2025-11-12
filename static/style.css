@@ -1,0 +1,253 @@
+/* ============================
+   Modern Blue–Teal Premium UI
+   Author: Bhanu Prakash
+   ============================ */
+
+/* ==== COLOR THEME ==== */
+:root {
+  --primary: #0077b6;
+  --secondary: #00b4d8;
+  --accent: #90e0ef;
+  --bg: #f7f9fc;
+  --text: #1a1a1a;
+  --muted: #6c757d;
+  --radius: 14px;
+  --shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease;
+}
+
+/* ==== GLOBAL ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  box-shadow: var(--shadow);
+  padding: 0.8rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin: 0 0.3rem;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ==== FLASH MESSAGES ==== */
+.alert {
+  border-radius: var(--radius);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.2rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.alert-success {
+  background: linear-gradient(45deg, #06d6a0, #118ab2);
+  color: white;
+}
+.alert-danger {
+  background: linear-gradient(45deg, #ef476f, #d90429);
+  color: white;
+}
+.alert-warning {
+  background: linear-gradient(45deg, #ffd166, #f8961e);
+  color: white;
+}
+.alert-info {
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  color: white;
+}
+
+/* ==== CARDS ==== */
+.card {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: #ffffff;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.card-title {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* ==== BUTTONS ==== */
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 1.5rem;
+  font-weight: 600;
+  transition: var(--transition);
+  letter-spacing: 0.3px;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  color: white;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #06d6a0, #118ab2);
+  color: white;
+}
+
+.btn-warning {
+  background: linear-gradient(45deg, #ffd166, #f8961e);
+  color: white;
+}
+
+.btn-danger {
+  background: linear-gradient(45deg, #ef476f, #d90429);
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==== FORMS ==== */
+.form-label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1.5px solid #e5e7eb;
+  padding: 0.75rem;
+  transition: var(--transition);
+  background-color: #fff;
+}
+
+.form-control:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 0.2rem rgba(0, 180, 216, 0.25);
+  transform: scale(1.02);
+}
+
+/* ==== ABOUT / CONTACT ==== */
+.about-header {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 3rem 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.about-section {
+  background: #ffffff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.about-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  color: var(--primary);
+  font-weight: 600;
+  border-left: 5px solid var(--secondary);
+  padding-left: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+footer p {
+  margin: 0.3rem;
+  font-size: 0.9rem;
+}
+
+/* ==== ANIMATIONS ==== */
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .card-body {
+    padding: 1.2rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin: 0.3rem 0;
+  }
+
+  .form-control {
+    font-size: 0.9rem;
+  }
+}
